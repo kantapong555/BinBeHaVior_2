@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BinBehavior Scan</title>
+    <link rel="stylesheet" href="scan.css">
+</head>
+<body>
+    <!--navigation-->
+    <header>
+        <h1>BBHV</h1>
+        <nav class="menu-bar">
+            <a href="index.html" class="active">Home</a>
+            <a href="scan.html">Scan</a>
+            <a href="contact.html">Contact</a> 
+        </nav>
+    </header>
+
+    <main class="scan-page">
+        <!--Scan Section-->
+
+        <h1>แสกนขยะของคุณ!</h1>
+
+        <!--button for choose file/cam-->
+
+        <label for="upload" class="scan-btn">ถ่ายรูป/อัปโหลด</label>
+        <input type="file" accept="image/*" id="upload" capture="envioronment" hidden>
+
+        <!--button analyze-->
+
+        <button id="analyze-btn" class="analyze-btn">ประมวลผล</button>
+
+        <!--show result-->
+
+        <div id="result" class="result-box">
+            <p>ผลลัพธ์แสดงตรงนี้!...</p>
+        </div>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>
